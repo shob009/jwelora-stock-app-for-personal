@@ -1,0 +1,6 @@
+{
+  "name": "Jwelora Inventory",
+  "description": "Mobile-first inventory management application for Jwelora Jewelry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
